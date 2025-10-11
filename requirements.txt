@@ -1,0 +1,11 @@
+# Core ML Libraries
+transformers
+torch
+accelerate>=0.26.0 # Add this line
+scikit-learn
+
+# Data Handling
+pandas
+
+# For sentencepiece tokenizers often used by transformers
+sentencepiece
